@@ -1,6 +1,13 @@
 {
   "rules": [
     {
+      "domain": [
+        "dsag3w1du2cu2.cloudfront.net",
+        "tmdb-image-prod.b-cdn.net",
+        "tmdb-web-image-prod.b-cdn.net"
+      ]
+    },
+    {
       "domain_suffix": [
         "101514.xyz",
         "114514.quest",
@@ -37,9 +44,9 @@
         "sharewithyou.dpdns.org",
         "taotu.ink",
         "teawaya.com",
-        "yusen.cc.cd",
-        "yusen.cyou",
-        "yusen6.ccwu.cc",
+        "themoviedb.org",
+        "tmdb.org",
+        "yuchu.tv",
         "yxmm.xyz",
         "zzm.li"
       ]
